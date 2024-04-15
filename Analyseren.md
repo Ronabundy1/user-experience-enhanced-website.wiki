@@ -4,7 +4,9 @@ Maak voor de opdrachtgever een website volgens de principes van progressive ench
 en past dat ook toe 
 
 User story1   Als bewoner kan ik via het contact formulier een initiatief zelf posten met fetch
-1.            Je kunt als gebruiker een Like/hartje plaatsen bij een initiatief ( Hover state) ( Active state) (error state) (Loading state) ( Succes state) ( Focus state) ( error state)
+1.            Je kunt als gebruiker een Like/hartje plaatsen bij een initiatief ( Hover state) ( Active state) (error state) (Loading state) ( Succes state) ( Focus state) ( error state) 
+
+app. post voor likes posten
 
 
 **Ontwerpen**
