@@ -1,3 +1,4 @@
 Welcome to the user-experience-enhanced-website wiki!
 
 https://github.com/Ronabundy1/user-experience-enhanced-website/wiki/Week-1
+https://github.com/Ronabundy1/user-experience-enhanced-website/wiki/Week-2
