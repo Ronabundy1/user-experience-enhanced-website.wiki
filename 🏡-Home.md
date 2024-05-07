@@ -1,4 +1,4 @@
-### User Experience Enhanced Website Wiki!
+## User Experience Enhanced Website Wiki!
 
 ### Overzicht
 Hier vind je alle informatie over mijn project om een betere website te maken. Ik werk aan het verbeteren van de gebruikerservaring en functionaliteit van de website.
