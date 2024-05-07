@@ -1,40 +1,71 @@
-**Goal**
+# Projectplanning - Sprint 10 (22/04 - 05/05)
 
-Maak voor de opdrachtgever een website volgens de principes van progressive enchantment neem hierbij ook mee wat je in het semester 1 heb geleerd 
-en past dat ook toe 
+## Doelen van deze Sprint
+- Verbeter de gebruikerservaring door nieuwe functies toe te voegen aan de website.(loading) 
+- Optimaliseer de prestaties van de website voor een snellere en vloeiendere ervaring.(Images)
+- Voltooi de ontwikkeling en testfase van de website. (Performance)
 
-User story1   Als bewoner kan ik via het contact formulier een initiatief zelf posten met fetch
-1.            Je kunt als gebruiker een Like/hartje plaatsen bij een initiatief ( Hover state) ( Active state) (error state) (Loading state) ( Succes state) ( Focus state) ( error state) 
+---
 
-app. post voor likes posten
+## planning
+
+- **Maandag 15/04**
+  - Bespreken met het team over het verbeteren van de gebruikerservaring.
+
+- **Woensdag 24/04**
+  - Leer over het belang van goede prestaties op het internet.
+  - Ontwerp nieuwe interacties en implementeer ze op de website.
+
+- **Dinsdag 07/05**
+  - Leer hoe ik afbeeldingen slim kan gebruiken voor een optimale website-ervaring.
+  - Voeg leuke animaties toe om de website aantrekkelijker te maken.
+
+- **Woensdag 08/05**
+  - Presenteer de voortgang aan de opdrachtgever.
+  - Evalueer deze sprint en reflecteer op de resultaten.
+
+---
+
+## Mijn Taken
+
+### User story
+
+- Gebruikers moeten ideeën kunnen voorstellen via een formulier op de website.
+- Als gebruiker heb ik de mogelijkheid toe om een 'like' of 'hartje' te geven aan een initatief 
+
+---
+
+## Ontwerp en Implementatie
+
+- Maak ontwerpschetsen om nieuwe interacties visueel te illustreren.
+- Bouw de kernfunctionaliteit van de website met HTML en NodeJS.
+- zorg voor goede feedback aan gebruikers.
+- Voeg interactieve functies toe aan de website met Javascript.
+
+---
+
+## Prestatieverbetering
+
+- Optimaliseer de prestaties van de website door te letten op laadsnelheid en responsiviteit.
+
+---
+
+## Extra Taken
+
+- Publiceer de website online voor openbare toegang.
+- Documenteer het ontwikkelproces en gemaakte keuzes in de Wiki.
+- Voer grondige tests uit om te garanderen dat de website goed werkt en gebruiksvriendelijk is.
+- Voeg interessante animaties en interactieve elementen toe om de website aantrekkelijker te maken.
+
+---
+
+## To do list Theorie
+
+- [Fetch API - Uitleg voor Webontwikkelaars](https://developer.mozilla.org/nl/docs/Web/API/Fetch_API/Using_Fetch)
+- Leer over het belang van goede prestaties op het internet.
+- Leer hoe je afbeeldingen slim kunt gebruiken voor een goede website-ervaring.
+- Ontdek hoe je leuke animaties kunt toevoegen aan je website.
+
+---
 
 
-**Ontwerpen**
-
-Bij het bouwen van een nieuwe interactie laat ik mijn ontwerpkeuzes zien doormiddel van wireflows en schetsen 
-
-**Progressive Enhancement**
-
-* Eerst bouw je de core functionality van je website in HTML, met behulp van formulieren en NodeJS, data. (Content layer)
-* Daarna voeg je CSS toe voor feedback voor de gebruiker en om de huisstijl toe te passen. (Presentation layer)
-* Daarna voeg je client-side JS toe om de User Experience te verbeteren. (Client-side scripting)
-
-
-**Performance**
-
-Je breidt deze sprint je code uit verschillende technieken om ervoor te zorgen dat de website een goede Performance heeft, zoals het voorkomen van layout shifts, toepassen van perceived performance en loading hints aan de browser in HTML, en het toepassen van responsive images.
-
-
-
-Planning
-Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
-
-*  Je website is online gepubliceerd
-*  Je hebt je proces bijgehouden in de Wiki
-*  Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
-*  Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
-*  Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
-*  Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om te testen of jouw website voldoet aan standaarden en gebruiksvriendelijk is
-*  Je hebt client-side Javascript gebruikt om de interface te verrijken
-
-Bronnen: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
