@@ -7,7 +7,7 @@ Vandaag hebben we geleerd hoe we onze websites sneller en responsiever kunnen ma
 
 Ik heb ervoor gezorgd dat de grote afbeelding op mijn startpagina er goed uitziet, of je nu op een computer, tablet of telefoon kijkt. Hierdoor laden de afbeeldingen sneller en past de pagina zich beter aan verschillende schermformaten aan.
 
-### = Kleine bestanden gebruiken voor snellere laadtijden
+### =Kleine bestanden gebruiken voor snellere laadtijden
 
 Ik heb mijn afbeeldingen kleiner gemaakt zonder de kwaliteit te verliezen. Hierdoor laden mijn webpagina's sneller, vooral op mobiele apparaten.
 
@@ -24,8 +24,10 @@ Ik heb een trucje toegepast waardoor afbeeldingen pas geladen worden als je naar
 
 
 
-toevoegen van <picture>
+
+### toevoegen van <picture>
 later heb ik begrepen dat ```<picture>``` vooral handig kan zijn bij het toevoegen van verschillende versie van een afbeelding
+
 
 
 ```html
