@@ -1,3 +1,45 @@
+# Analyseren
+## Verslag van Leeractiviteit: Verbeteren van Websiteprestaties
+
+Vandaag hebben we geleerd hoe we onze websites sneller en responsiever kunnen maken. Hier zijn een paar dingen die ik heb gedaan:
+
+### Afbeeldingen die zich aanpassen aan verschillende schermen
+
+Ik heb ervoor gezorgd dat de grote afbeelding op mijn startpagina er goed uitziet, of je nu op een computer, tablet of telefoon kijkt. Hierdoor laden de afbeeldingen sneller en past de pagina zich beter aan verschillende schermformaten aan.
+
+### = Kleine bestanden gebruiken voor snellere laadtijden
+
+Ik heb mijn afbeeldingen kleiner gemaakt zonder de kwaliteit te verliezen. Hierdoor laden mijn webpagina's sneller, vooral op mobiele apparaten.
+
+###  Afbeeldingen slim laden
+
+Ik heb een trucje toegepast waardoor afbeeldingen pas geladen worden als je naar beneden scrolt en ze bijna in beeld komen. Dit bespaart tijd bij het laden van de pagina.
+
+
+```html
+<img loading="lazy" src="/images/neighbourhood.jpg" alt="Illust">
+```
+
+<img width="1120" alt="image" src="https://github.com/Ronabundy1/user-experience-enhanced-website/assets/118179932/957ca895-cdf5-419c-8433-bbfeac4fe515">
+
+
+
+toevoegen van <picture>
+later heb ik begrepen dat ```<picture>``` vooral handig kan zijn bij het toevoegen van verschillende versie van een afbeelding
+
+
+```html
+<!-- WebP bron voor browsers die WebP ondersteunen -->
+<source srcset="/images/image.webp" type="image/webp">
+
+<!-- Fallback voor browsers die WebP niet ondersteunen -->
+<source srcset="/images/image.jpg" type="image/jpeg">
+
+<!-- Fallback als geen van de bronnen wordt ondersteund -->
+<img src="/images/image.jpg" alt="Logo Dienstenmarkt Markt Amsterdam" 
+     loading="lazy" width="600" height="340" style="max-width: 100%; height: auto;">
+```
+
 # **Ontwerpen**'
 
 
@@ -6,8 +48,6 @@
 ![210f9996-2456-4beb-88b3-8a3198779b04](https://github.com/Ronabundy1/user-experience-enhanced-website/assets/118179932/c29abe09-14ad-46f3-8ac0-ac64f23bf091)
 
 # Bouwen
-
-
 
 
 # Testen
