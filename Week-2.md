@@ -50,7 +50,10 @@ later heb ik begrepen dat ```<picture>``` vooral handig kan zijn bij het toevoeg
 ![210f9996-2456-4beb-88b3-8a3198779b04](https://github.com/Ronabundy1/user-experience-enhanced-website/assets/118179932/c29abe09-14ad-46f3-8ac0-ac64f23bf091)
 
 # Bouwen
+* **Like Button** : https://github.com/Ronabundy1/user-experience-enhanced-website/blob/ad32e751c4f0c58829c47567fe58f4e0c99a7d24/app.js#L96C1-L142C1
+* **Javascript** : https://github.com/Ronabundy1/user-experience-enhanced-website/blob/ad32e751c4f0c58829c47567fe58f4e0c99a7d24/public/main.js#L1C1-L39C2
 
+een minpunt van mij om was voor de like button het beter was om hiervan een formulier van te maken zodat het mogelijk werkt als js uit staat 
 
 # Testen
 
